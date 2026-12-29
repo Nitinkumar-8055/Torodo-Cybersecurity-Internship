@@ -13,7 +13,7 @@ This repository documents my two-month cybersecurity internship at Torodo by Wor
 
 | Task | Project | Status |
 |---|---|---|
-| Task 01 | To be updated | Pending |
+| Task 01 | on linkedin |completed  |
 | Task 02 | Quarterly User Access Review | In Progress |
 | Task 03 | To be updated | Pending |
 | Task 04 | To be updated | Pending |
