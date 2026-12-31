@@ -1,0 +1,13 @@
+person,id,system,account,last_allowed_day,enabled,used_after_exit_IST,action
+Aarti Deshpande,GCL-0181,directory,aarti.deshpande,2026-11-14,yes,21 Nov 22:11,"Escalate today, disable, keep logs, do not contact"
+Aarti Deshpande,GCL-0181,vpn,aarti.deshpande,2026-11-14,yes,15 Nov 00:35; 21 Nov 22:10,"Escalate today, disable, keep logs, do not contact"
+Ashwini Ghorpade,GCL-0138,booking_console,ashwini.ghorpade@ghatpath.example,2026-10-31,yes,02 Nov 10:12,"Escalate today, disable, keep logs, do not contact"
+Harshad Shaikh,GCL-0182,directory,harshad.shaikh,2026-10-16,yes,,Disable within 1 working day
+Harshad Shaikh,GCL-0182,finance,GCL0182,2026-10-16,yes,,Disable within 1 working day
+Harshad Shaikh,GCL-0182,vpn,harshad.shaikh,2026-10-16,yes,,Disable within 1 working day
+Kailas Sawant,CTR-12,vpn,ext.kailas.sawant,2026-11-15,yes,,Disable within 1 working day and tell the sponsor
+Madhuri Gavade,GCL-0037,vpn,madhuri.gavade,2026-09-30,yes,,Disable within 1 working day
+Nikhil Ghorpade,GCL-0028,booking_console,nikhil.ghorpade@ghatpath.example,2026-08-14,yes,,Disable within 1 working day
+Pallavi Hiremath,GCL-0049,booking_console,pallavi.hiremath@ghatpath.example,2026-10-30,yes,,Disable within 1 working day
+Seema Pujari,CTR-04,booking_console,ext.seema.pujari@ghatpath.example,2026-10-31,yes,,Disable within 1 working day and tell the sponsor
+Seema Pujari,CTR-04,directory,ext.seema.pujari,2026-10-31,yes,,Disable within 1 working day and tell the sponsor
